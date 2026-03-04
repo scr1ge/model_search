@@ -311,6 +311,12 @@ connect to this database and an async search will begin.
 ## Cloud AutoML
 Want to try higher performance AutoML without writing code? Try:
 https://cloud.google.com/automl-tables
+ HEAD
 Строка от branch2: первое изменение
 Строка от branch2: второе изменение
 Строка от branch2: третье изменение
+
+Строка от branch1: первое изменение
+Строка от branch1: второе изменение
+Строка от branch1: третье изменение
+ branch1
