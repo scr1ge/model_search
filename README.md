@@ -312,3 +312,4 @@ connect to this database and an async search will begin.
 Want to try higher performance AutoML without writing code? Try:
 https://cloud.google.com/automl-tables
 Строка от branch2: первое изменение
+Строка от branch2: второе изменение
